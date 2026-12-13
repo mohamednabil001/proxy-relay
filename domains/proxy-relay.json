@@ -1,5 +1,7 @@
 {
   "activation_domains": [
-    "panel.relay.arabicsawa.xyz"
+    "panel.relay.arabicsawa.xyz",
+    "panel2.backup-domain.xyz",
+    "panel3.another-domain.xyz"
   ]
 }
