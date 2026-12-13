@@ -1,0 +1,14 @@
+name: Purge jsDelivr cache
+
+on:
+  push:
+    paths:
+      - "domains/**"
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge all domain files
+        run: |
+          curl -s "https://purge.jsdelivr.net/gh/mohamednabil001/proxy-relay/domains/proxy-relay.json"
